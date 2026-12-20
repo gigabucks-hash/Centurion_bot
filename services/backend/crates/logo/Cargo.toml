@@ -10,9 +10,9 @@ publish.workspace = true
 # Reviewed in docs/LOGO_PROXY.md (§Dependency review). Exact pins; no default features where optional.
 [dependencies]
 png = { version = "=0.18.1", default-features = false }
-zune-jpeg = { version = "=0.5.15", default-features = false, features = ["std"] }
+zune-jpeg = { version = "=0.5.17", default-features = false, features = ["std"] }
 gif = { version = "=0.14.2", default-features = false, features = ["std"] }
-image-webp = { version = "=0.2.4", default-features = false }
+image-webp = { version = "=0.2.5", default-features = false }
 
 [lints]
 workspace = true
