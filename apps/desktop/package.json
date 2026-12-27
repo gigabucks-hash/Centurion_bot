@@ -19,22 +19,22 @@
     "typecheck:pinned": "scripts/tsc-pinned.sh"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.9.0",
+    "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-updater": "^2.14.1",
-    "lightweight-charts": "^5.3.0",
-    "lucide-react": "1.72.0",
+    "lightweight-charts": "^5.4.0",
+    "lucide-react": "1.96.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.9.0",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.0.0",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.7"
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.6"
   }
 }
